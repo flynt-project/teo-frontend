@@ -15,7 +15,7 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@0.17.0 create --template minimal --types ts --add eslint --install npm teo
+npx sv@0.17.0 create --template minimal --types ts --add eslint --install npm .
 ```
 
 ## Developing
@@ -40,4 +40,3 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
-# TheEvilFrontend
